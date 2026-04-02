@@ -62,50 +62,50 @@ function HomePage() {
       return 'https://ik.imagekit.io/lt7mwv7fv/New%20Products%202/Collections/trousers-collection.jpg';
     }
     
-    // Fallback to slug-based filename
-    return `/images/collections/${collection.slug}.jpg`;
+    // Fallback to ImageKit placeholder
+    return 'https://ik.imagekit.io/lt7mwv7fv/placeholder.jpg';
   };
 
   // Hero images array (Peter England Style)
   const desktopHeroImages = useMemo(() => [
     {
-      src: '/images/hero/17.jpg',
+      src: 'https://ik.imagekit.io/lt7mwv7fv/New%20Products%202/Hero/hero-17.jpg',
       alt: 'Black Locust Premium Fashion Collection 3',
       title: '',
       subtitle: ''
     },
     {
-      src: '/images/hero/18.jpg',
+      src: 'https://ik.imagekit.io/lt7mwv7fv/New%20Products%202/Hero/hero-18.jpg',
       alt: 'Black Locust Premium Fashion Collection 4',
       title: '',
       subtitle: ''
     },
     {
-      src: '/images/hero/19.jpg',
+      src: 'https://ik.imagekit.io/lt7mwv7fv/New%20Products%202/Hero/hero-19.jpg',
       alt: 'Black Locust Premium Fashion Collection 5',
       title: '',
       subtitle: ''
     },
     {
-      src: '/images/hero/20.jpg',
+      src: 'https://ik.imagekit.io/lt7mwv7fv/New%20Products%202/Hero/hero-20.jpg',
       alt: 'Black Locust Premium Fashion Collection 6',
       title: '',
       subtitle: ''
     },
     {
-      src: '/images/hero/21.jpg',
+      src: 'https://ik.imagekit.io/lt7mwv7fv/New%20Products%202/Hero/hero-21.jpg',
       alt: 'Black Locust Premium Fashion Collection 7',
       title: '',
       subtitle: ''
     },
     {
-      src: '/images/hero/22.jpg',
+      src: 'https://ik.imagekit.io/lt7mwv7fv/New%20Products%202/Hero/hero-22.jpg',
       alt: 'Black Locust Premium Fashion Collection 8',
       title: '',
       subtitle: ''
     },
     {
-      src: '/images/hero/23.jpg',
+      src: 'https://ik.imagekit.io/lt7mwv7fv/New%20Products%202/Hero/hero-23.jpg',
       alt: 'Black Locust Premium Fashion Collection 9',
       title: '',
       subtitle: ''
@@ -114,43 +114,43 @@ function HomePage() {
 
   const mobileHeroImages = useMemo(() => [
     {
-      src: '/images/hero/24.jpg',
+      src: 'https://ik.imagekit.io/lt7mwv7fv/New%20Products%202/Hero/hero-24.jpg',
       alt: 'Black Locust Mobile Fashion Collection 1',
       title: '',
       subtitle: ''
     },
     {
-      src: '/images/hero/25.jpg',
+      src: 'https://ik.imagekit.io/lt7mwv7fv/New%20Products%202/Hero/hero-25.jpg',
       alt: 'Black Locust Mobile Fashion Collection 2',
       title: '',
       subtitle: ''
     },
     {
-      src: '/images/hero/26.jpg',
+      src: 'https://ik.imagekit.io/lt7mwv7fv/New%20Products%202/Hero/hero-26.jpg',
       alt: 'Black Locust Mobile Fashion Collection 3',
       title: '',
       subtitle: ''
     },
     {
-      src: '/images/hero/27.jpg',
+      src: 'https://ik.imagekit.io/lt7mwv7fv/New%20Products%202/Hero/hero-27.jpg',
       alt: 'Black Locust Mobile Fashion Collection 4',
       title: '',
       subtitle: ''
     },
     {
-      src: '/images/hero/28.jpg',
+      src: 'https://ik.imagekit.io/lt7mwv7fv/New%20Products%202/Hero/hero-28.jpg',
       alt: 'Black Locust Mobile Fashion Collection 5',
       title: '',
       subtitle: ''
     },
     {
-      src: '/images/hero/29.jpg',
+      src: 'https://ik.imagekit.io/lt7mwv7fv/New%20Products%202/Hero/hero-29.jpg',
       alt: 'Black Locust Mobile Fashion Collection 6',
       title: '',
       subtitle: ''
     },
     {
-      src: '/images/hero/30.jpg',
+      src: 'https://ik.imagekit.io/lt7mwv7fv/New%20Products%202/Hero/hero-30.jpg',
       alt: 'Black Locust Mobile Fashion Collection 7',
       title: '',
       subtitle: ''
@@ -381,7 +381,7 @@ function HomePage() {
                       className="w-full h-full object-cover transition-transform duration-500"
                       onError={(e) => {
                         console.log('Failed to load image for:', collection.name, 'slug:', collection.slug);
-                        e.target.src = '/images/placeholder.jpg'; // Fallback image
+                        e.target.src = 'https://ik.imagekit.io/lt7mwv7fv/placeholder.jpg'; // Fallback image
                       }}
                     />
                   </div>
@@ -450,7 +450,7 @@ function HomePage() {
               <div key={product._id} className="bg-white rounded-lg shadow-md hover:shadow-lg transition-all duration-300 overflow-hidden group">
                 <div className="aspect-[3/4] overflow-hidden cursor-pointer" onClick={() => handleProductClick(product._id)}>
                   <img
-                    src={product.images?.[0]?.url || "/images/placeholder.jpg"}
+                    src={product.images?.[0]?.url || "https://ik.imagekit.io/lt7mwv7fv/placeholder.jpg"}
                     alt={product.name}
                     className="w-full h-full object-cover rounded-lg transition-transform duration-300 group-hover:scale-105"
                   />
@@ -488,7 +488,7 @@ function HomePage() {
                   <div className="aspect-[3/4] overflow-hidden cursor-pointer" onClick={() => handleProductClick(product._id)}>
                     <div className="relative">
                       <img
-                        src={product.images?.[0]?.url || "/images/placeholder.jpg"}
+                        src={product.images?.[0]?.url || "https://ik.imagekit.io/lt7mwv7fv/placeholder.jpg"}
                         alt={product.name}
                         className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                       />
@@ -553,7 +553,7 @@ function HomePage() {
                 <div key={product._id} className="bg-white rounded-lg shadow-md hover:shadow-lg transition-all duration-300 overflow-hidden group">
                   <div className="aspect-[3/4] overflow-hidden cursor-pointer" onClick={() => handleProductClick(product._id)}>
                     <img
-                      src={product.images?.[0]?.url || "/images/placeholder.jpg"}
+                      src={product.images?.[0]?.url || "https://ik.imagekit.io/lt7mwv7fv/placeholder.jpg"}
                       alt={product.name}
                       className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                     />
@@ -600,7 +600,7 @@ function HomePage() {
                   <div key={product._id} className="bg-white rounded-lg shadow-md hover:shadow-lg transition-all duration-300 overflow-hidden group">
                     <div className="aspect-[3/4] overflow-hidden cursor-pointer" onClick={() => handleProductClick(product._id)}>
                       <img
-                        src={product.images?.[0]?.url || "/images/placeholder.jpg"}
+                        src={product.images?.[0]?.url || "https://ik.imagekit.io/lt7mwv7fv/placeholder.jpg"}
                         alt={product.name}
                         className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                       />

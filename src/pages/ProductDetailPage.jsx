@@ -134,7 +134,7 @@ function ProductDetailPage() {
             {/* Main Image */}
             <div className="aspect-[3/4] overflow-hidden bg-gray-50 rounded-lg">
               <img
-                src={productImages[currentImageIndex]?.url || "/images/placeholder.jpg"}
+                src={productImages[currentImageIndex]?.url || "https://ik.imagekit.io/lt7mwv7fv/placeholder.jpg"}
                 alt={product.name}
                 className="w-full h-full object-cover"
               />

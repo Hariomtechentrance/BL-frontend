@@ -174,7 +174,7 @@ function CategoryPage() {
                 <div className="aspect-[3/4] overflow-hidden cursor-pointer" onClick={() => handleProductClick(product._id)}>
                   <div className="relative">
                     <img
-                      src={product.images?.[0]?.url || "/images/placeholder.jpg"}
+                      src={product.images?.[0]?.url || "https://ik.imagekit.io/lt7mwv7fv/placeholder.jpg"}
                       alt={product.name}
                       className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                     />

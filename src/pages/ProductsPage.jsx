@@ -164,7 +164,7 @@ function ProductsPage() {
                   <div className="w-full sm:w-48 h-48 bg-gray-50 rounded-md overflow-hidden flex-shrink-0 cursor-pointer" onClick={() => handleProductClick(product._id)}>
                     <div className="relative w-full h-full">
                       <img
-                        src={product.images?.[0]?.url || "/images/placeholder.jpg"}
+                        src={product.images?.[0]?.url || "https://ik.imagekit.io/lt7mwv7fv/placeholder.jpg"}
                         alt={product.name}
                         className="w-full h-full object-cover rounded-lg transition-transform duration-300 hover:scale-105"
                       />
