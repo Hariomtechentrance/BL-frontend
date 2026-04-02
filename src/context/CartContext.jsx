@@ -39,7 +39,8 @@ const clearCartFromLocalStorage = () => {
 const initialState = {
   items: [],
   totalItems: 0,
-  totalAmount: 0
+  totalAmount: 0,
+  wishlist: []
 };
 
 // Cart reducer
@@ -111,6 +112,24 @@ const cartReducer = (state, action) => {
         totalItems: action.payload.items.length,
         totalAmount: action.payload.items.reduce((sum, item) => sum + (item.price * item.quantity), 0)
       };
+    
+    case 'TOGGLE_WISHLIST':
+      const product = action.payload;
+      const existingIndex = state.wishlist.findIndex(item => item.id === product.id);
+      
+      if (existingIndex >= 0) {
+        // Remove from wishlist
+        return {
+          ...state,
+          wishlist: state.wishlist.filter(item => item.id !== product.id)
+        };
+      } else {
+        // Add to wishlist
+        return {
+          ...state,
+          wishlist: [...state.wishlist, product]
+        };
+      }
 
     default:
       return state;
